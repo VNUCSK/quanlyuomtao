@@ -1,0 +1,65 @@
+[
+  {
+    "id": "acc-u01",
+    "role": "U01",
+    "name": "[Họ tên]",
+    "email": "[email]",
+    "projects": []
+  },
+  {
+    "id": "acc-u02",
+    "role": "U02",
+    "name": "[Họ tên]",
+    "email": "[email]",
+    "projects": []
+  },
+  {
+    "id": "acc-u03",
+    "role": "U03",
+    "name": "[Họ tên]",
+    "email": "[email]",
+    "projects": []
+  },
+  {
+    "id": "acc-u04",
+    "role": "U04",
+    "name": "[Họ tên]",
+    "email": "[email]",
+    "projects": []
+  },
+  {
+    "id": "acc-u05",
+    "role": "U05",
+    "name": "[Họ tên]",
+    "email": "[email]",
+    "projects": []
+  },
+  {
+    "id": "acc-u06",
+    "role": "U06",
+    "name": "[Họ tên]",
+    "email": "[email]",
+    "projects": []
+  },
+  {
+    "id": "acc-u07",
+    "role": "U07",
+    "name": "[Họ tên]",
+    "email": "[email]",
+    "projects": []
+  },
+  {
+    "id": "acc-u08",
+    "role": "U08",
+    "name": "[Họ tên]",
+    "email": "[email]",
+    "projects": []
+  },
+  {
+    "id": "acc-u09",
+    "role": "U09",
+    "name": "[Họ tên]",
+    "email": "[email]",
+    "projects": []
+  }
+]

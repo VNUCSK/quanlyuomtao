@@ -1,0 +1,47 @@
+[
+  {
+    "id": "U01",
+    "n": "Quản trị viên hệ thống",
+    "d": "Quản lý tài khoản, phân quyền, cấu hình hệ thống"
+  },
+  {
+    "id": "U02",
+    "n": "Ban quản lý chương trình",
+    "d": "Quản lý chương trình, dự án, tiến độ và kết quả ươm tạo"
+  },
+  {
+    "id": "U03",
+    "n": "Trưởng nhóm dự án",
+    "d": "Quản lý thành viên, cập nhật dữ liệu và báo cáo dự án"
+  },
+  {
+    "id": "U04",
+    "n": "Thành viên dự án/sinh viên",
+    "d": "Thực hiện nhiệm vụ, cập nhật kết quả và minh chứng cá nhân"
+  },
+  {
+    "id": "U05",
+    "n": "Cố vấn – Mentor",
+    "d": "Theo dõi, hỗ trợ, nhận xét và xác minh kết quả theo thẩm quyền"
+  },
+  {
+    "id": "U06",
+    "n": "Chuyên gia/hội đồng đánh giá",
+    "d": "Đánh giá dự án, năng lực và xét chuyển giai đoạn"
+  },
+  {
+    "id": "U07",
+    "n": "Nhà đầu tư",
+    "d": "Tìm kiếm dự án, xem hồ sơ được chia sẻ và đề nghị đầu tư"
+  },
+  {
+    "id": "U08",
+    "n": "Doanh nghiệp/đối tác",
+    "d": "Tìm kiếm sản phẩm, công nghệ và đề nghị hợp tác"
+  },
+  {
+    "id": "U09",
+    "n": "Khách truy cập",
+    "d": "Xem hồ sơ công khai thông qua website hoặc mã QR"
+  }
+]

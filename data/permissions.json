@@ -1,0 +1,197 @@
+[
+  {
+    "k": "view",
+    "l": "Xem hồ sơ dự án",
+    "v": [
+      "Không",
+      "Có",
+      "Dự án mình",
+      "Theo quyền",
+      "Được giao",
+      "Được giao",
+      "Được chia sẻ",
+      "Được chia sẻ",
+      "Chỉ hồ sơ công khai"
+    ]
+  },
+  {
+    "k": "prog",
+    "l": "Tạo chương trình",
+    "v": [
+      "Không",
+      "Có",
+      "Không",
+      "Không",
+      "Không",
+      "Không",
+      "Không",
+      "Không",
+      "Không"
+    ]
+  },
+  {
+    "k": "updateKPI",
+    "l": "Cập nhật KPI và tiến độ",
+    "v": [
+      "Không",
+      "Theo quyền",
+      "Có",
+      "Theo quyền",
+      "Không",
+      "Không",
+      "Không",
+      "Không",
+      "Không"
+    ]
+  },
+  {
+    "k": "assignTask",
+    "l": "Giao nhiệm vụ",
+    "v": [
+      "Không",
+      "Có",
+      "Có",
+      "Không",
+      "Đề xuất",
+      "Không",
+      "Không",
+      "Không",
+      "Không"
+    ]
+  },
+  {
+    "k": "evidence",
+    "l": "Nộp minh chứng",
+    "v": [
+      "Không",
+      "Có",
+      "Có",
+      "Có",
+      "Có",
+      "Theo quyền",
+      "Không",
+      "Không",
+      "Không"
+    ]
+  },
+  {
+    "k": "verify",
+    "l": "Xác minh dữ liệu",
+    "v": [
+      "Không",
+      "Có",
+      "Không tự duyệt",
+      "Không",
+      "Theo chuyên môn",
+      "Theo quyền",
+      "Không",
+      "Không",
+      "Không"
+    ]
+  },
+  {
+    "k": "assessProject",
+    "l": "Đánh giá dự án",
+    "v": [
+      "Không",
+      "Theo quyền",
+      "Tự đánh giá",
+      "Theo yêu cầu",
+      "Có",
+      "Có",
+      "Không",
+      "Không",
+      "Không"
+    ]
+  },
+  {
+    "k": "assessPerson",
+    "l": "Đánh giá cá nhân",
+    "v": [
+      "Không",
+      "Theo quyền",
+      "Phản hồi",
+      "Tự đánh giá",
+      "Theo quyền",
+      "Theo quyền",
+      "Không",
+      "Không",
+      "Không"
+    ]
+  },
+  {
+    "k": "approveStage",
+    "l": "Duyệt chuyển giai đoạn",
+    "v": [
+      "Không",
+      "Theo quyền",
+      "Không",
+      "Không",
+      "Đề xuất",
+      "Có",
+      "Không",
+      "Không",
+      "Không"
+    ]
+  },
+  {
+    "k": "approveQR",
+    "l": "Duyệt nội dung QR công khai",
+    "v": [
+      "Không",
+      "Có",
+      "Đề xuất",
+      "Đề xuất cá nhân",
+      "Không",
+      "Không",
+      "Không",
+      "Không",
+      "Không"
+    ]
+  },
+  {
+    "k": "finance",
+    "l": "Xem dữ liệu tài chính",
+    "v": [
+      "Không",
+      "Theo quyền",
+      "Có",
+      "Theo quyền",
+      "Theo quyền",
+      "Theo quyền",
+      "Được chia sẻ",
+      "Được chia sẻ",
+      "Không"
+    ]
+  },
+  {
+    "k": "connect",
+    "l": "Đề nghị kết nối",
+    "v": [
+      "Không",
+      "Có",
+      "Có",
+      "Theo quyền",
+      "Có",
+      "Có",
+      "Có",
+      "Có",
+      "Có"
+    ]
+  },
+  {
+    "k": "admin",
+    "l": "Quản lý tài khoản và phân quyền",
+    "v": [
+      "Có",
+      "Không",
+      "Không",
+      "Không",
+      "Không",
+      "Không",
+      "Không",
+      "Không",
+      "Không"
+    ]
+  }
+]
