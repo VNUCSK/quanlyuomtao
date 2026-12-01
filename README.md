@@ -69,3 +69,34 @@ Thêm tài khoản dùng chung mọi máy: mở `tools/tao-tai-khoan.html` trên
 2. Giải nén zip, tải **nội dung bên trong thư mục `ijp-journey`** (có `index.html` ở gốc) lên repository, không tải cả thư mục bọc ngoài. Nhớ có cả file ẩn `.nojekyll`.
 3. Vào Settings > Pages > Source: "Deploy from a branch", chọn nhánh `main`, thư mục `/ (root)`, bấm Save.
 4. Chờ 1–2 phút, mở `https://<tên-github>.github.io/<tên-repo>/`.
+
+
+## Phân quyền thực tế theo hành động và phạm vi dự án
+
+Quyền không chỉ theo vai trò mà theo **44 hành động** (xem, tạo, sửa, duyệt, xóa, xuất...) và **phạm vi dự án** của từng tài khoản. Nguồn duy nhất là `assets/js/policy.js`; mọi nút, form và tab đều đọc từ đây.
+
+Mức quyền: Toàn quyền · Dự án của mình · Dự án được giao · Được chia sẻ · Chỉ của bản thân · Đề xuất (cần duyệt) · Cấp riêng (phải được cấp) · Không.
+
+| Vai trò | Làm được |
+|---|---|
+| U01 Quản trị hệ thống | Toàn quyền thao tác trên mọi nội dung: đăng banner/tin tức, đánh giá và chốt điểm, sửa mọi dự án, xóa, xuất dữ liệu; quản lý tài khoản, phạm vi dự án, **chỉnh ma trận quyền**; xem nhật ký |
+| U02 Ban quản lý | Như U01 trên dữ liệu chương trình/dự án: tạo chương trình và dự án, tuyển chọn, chốt baseline, đăng nội dung trang chủ, đánh giá chính thức, duyệt QR/giai đoạn, nghiệm thu; **gán phạm vi dự án cho tài khoản**; không quản lý tài khoản và ma trận |
+| U03 Trưởng nhóm | Chỉ dự án của mình: sửa mô tả/lĩnh vực/nhu cầu kết nối, giao và nghiệm thu nhiệm vụ, nhật ký, KPI, thành viên, sản phẩm, tài chính, tự đánh giá; **đề xuất** công khai QR; không tự xác minh dữ liệu của mình |
+| U04 Thành viên | Dự án của mình: ghi nhật ký, sản phẩm, nộp minh chứng; cập nhật nhiệm vụ do mình phụ trách (đạt 100% thì sang "Chờ duyệt"); tự đánh giá năng lực; **đề xuất** sửa thông tin dự án; KPI chỉ khi được cấp riêng |
+| U05 Cố vấn | Dự án được giao: ghi phiên cố vấn, xác minh dữ liệu, đánh giá, nộp minh chứng; **đề xuất** nhiệm vụ và chuyển giai đoạn |
+| U06 Hội đồng | Dự án được giao: đánh giá, chốt điểm chính thức, duyệt chuyển giai đoạn, xác minh; chấm hồ sơ đăng ký |
+| U07, U08 | Chỉ dự án được chia sẻ, xem tài chính được chia sẻ, gửi đề nghị kết nối |
+| U09 Khách | Chỉ nội dung công khai, gửi đăng ký và đề nghị kết nối |
+
+Điểm khác bản gốc (PDF 9.2): U01 và U02 được nâng lên thao tác toàn bộ nội dung theo yêu cầu vận hành (bản gốc U01 chỉ quản tài khoản, U02 "theo quyền"). Có thể đổi lại ngay ở ma trận.
+
+Cơ chế đi kèm:
+- **Phạm vi dự án**: mỗi tài khoản có danh sách dự án được gán (hoặc dự án đã chia sẻ cho vai trò đó). Form chỉ cho chọn dự án trong phạm vi; gửi mã dự án ngoài phạm vi bị từ chối.
+- **Hàng chờ duyệt**: đề xuất của cố vấn (nhiệm vụ) và thành viên (sửa thông tin) chỉ áp dụng sau khi người có thẩm quyền duyệt.
+- **Loại điểm đánh giá**: Tự đánh giá / Người đánh giá / Chính thức; chỉ điểm Chính thức dùng để so sánh tiến bộ.
+- **Nghiệm thu**: người nhận việc không tự đặt "Hoàn thành".
+- **Quyền cấp riêng**: một số quyền (ví dụ cập nhật KPI của thành viên) chỉ có hiệu lực khi quản trị cấp cho đúng tài khoản.
+- **Chỉnh ma trận**: U01 vào Sitemap & module > Quản lý tài khoản và phân quyền. Bấm "Xuất file ghi đè" rồi dán nội dung vào `assets/js/policy-override.js` để áp dụng cho mọi người dùng trên GitHub.
+- **Nội dung trang chủ**: mục "Nội dung công khai và tin tức" (U01, U02) sửa banner, thông báo nổi bật, giới thiệu và đăng tin.
+
+Lưu ý như phần đăng nhập: quyền được kiểm tra ở trình duyệt nên chỉ đủ cho chạy thử. Khi triển khai thật phải kiểm tra lại ở máy chủ và cơ sở dữ liệu.
