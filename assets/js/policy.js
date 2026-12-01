@@ -44,6 +44,8 @@ var ACT=[
 ['app.baseline','Chốt dữ liệu đầu kỳ (baseline)','Chương trình và tuyển chọn','a a n n n n n n n'],
 ['cms.edit','Sửa banner, giới thiệu, nội dung trang chủ','Nội dung công khai','a a n n n n n n n'],
 ['news.post','Đăng tin tức, thông báo','Nội dung công khai','a a n n n n n n n'],
+['media.manage','Tải lên, thay ảnh trên toàn bộ website (banner, giới thiệu, thư viện, đối tác, dự án, thành viên, tin tức)','Nội dung công khai','a a n n n n n n n'],
+['media.project','Tải lên, thay ảnh bìa của dự án mình phụ trách','Nội dung công khai','a a o n n n n n n'],
 ['data.delete','Xóa bản ghi dữ liệu','Hệ thống','a a o n n n n n n'],
 ['data.export','Xuất dữ liệu, báo cáo','Hệ thống','a a o n g g n n n'],
 ['admin.config','Cấu hình KPI, biểu mẫu, rubric','Hệ thống','a a n n n n n n n'],

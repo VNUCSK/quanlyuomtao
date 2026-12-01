@@ -100,3 +100,39 @@ Cơ chế đi kèm:
 - **Nội dung trang chủ**: mục "Nội dung công khai và tin tức" (U01, U02) sửa banner, thông báo nổi bật, giới thiệu và đăng tin.
 
 Lưu ý như phần đăng nhập: quyền được kiểm tra ở trình duyệt nên chỉ đủ cho chạy thử. Khi triển khai thật phải kiểm tra lại ở máy chủ và cơ sở dữ liệu.
+
+
+## Quản lý hình ảnh (khung ảnh cho tài khoản admin)
+
+Tài khoản có quyền **media.manage** (mặc định U01 và U02) thấy nút **📷 Tải ảnh lên / Thay ảnh** ở mọi khung ảnh, cùng nút **🖼 Quản lý ảnh** ở góc trái dưới màn hình. Trưởng nhóm (U03) có quyền **media.project**: chỉ đổi ảnh bìa dự án của mình. Hai quyền này chỉnh được trong ma trận phân quyền (nhóm "Nội dung công khai").
+
+Các vị trí có khung ảnh:
+
+| Vị trí | Tỷ lệ | Ghi chú |
+|---|---|---|
+| Logo ĐHQGHN (thanh điều hướng) | giữ nguyên, PNG | chỉ đổi trong bảng Quản lý ảnh |
+| Ảnh nền banner trang chủ | 3:1 (1920×640) | tự phủ lớp màu để chữ dễ đọc |
+| Ảnh giới thiệu chương trình | 4:3 | mục "Về chương trình" |
+| Thư viện hoạt động (6 ảnh) | 3:2 | mục "Khoảnh khắc chương trình", tự ẩn khi chưa có ảnh |
+| Logo đối tác, nhà tài trợ (6 logo) | giữ nguyên, PNG | mục "Đối tác và nhà tài trợ", tự ẩn khi chưa có ảnh |
+| Ảnh dự án (thẻ, hồ sơ, danh sách) | 16:9 | mỗi mã dự án một ảnh |
+| Ảnh thành viên | vuông | chỉ dùng khi cá nhân đồng ý hiển thị |
+| Ảnh tin tức | 16:9 | mỗi tin một ảnh, ở mục Nội dung công khai và tin tức |
+
+Cách dùng: bấm nút trên khung > chọn ảnh JPG/PNG/WebP (tối đa 15 MB) > kéo và phóng to để chọn phần hiển thị > "Dùng ảnh này". Ảnh được cắt đúng tỷ lệ, nén và lưu tạm **trong trình duyệt của bạn** (IndexedDB), nên chỉ bạn thấy cho tới khi xuất bản.
+
+**Xuất bản để mọi người cùng thấy:**
+1. Bấm **🖼 Quản lý ảnh > Tải gói xuất bản (.zip)**.
+2. Giải nén, chép thư mục `assets` vào repository GitHub, giữ nguyên đường dẫn (gói đã gồm `assets/js/media-manifest.js`), rồi commit.
+3. Sau 1–2 phút website cập nhật; bản nháp trong trình duyệt tự được dọn.
+
+Gỡ hẳn một ảnh đã xuất bản: xóa file ảnh trong repository và xóa khóa tương ứng trong `assets/js/media-manifest.js`.
+
+Giới hạn: bản nháp chỉ nằm trong trình duyệt đã tải lên (xóa dữ liệu duyệt web sẽ mất, nên xuất bản sớm). Muốn tải ảnh lên là hiện ngay cho mọi người, không qua bước chép vào GitHub, cần máy chủ lưu trữ (ví dụ Supabase Storage); quyền `media.manage` và `media.project` đã sẵn để nối vào.
+
+## Thay đổi để vận hành chuyên nghiệp hơn
+
+- Đặt `demoHint:false` trong `assets/js/accounts.js`: cửa sổ đăng nhập không còn liệt kê tài khoản dùng thử. Mật khẩu demo vẫn hoạt động, **hãy đổi trước khi công bố** (xem phần Đăng nhập ở trên).
+- Thêm mô tả trang, ảnh đại diện tab (favicon), thẻ chia sẻ mạng xã hội, liên kết "Bỏ qua điều hướng", viền focus rõ cho bàn phím, tôn trọng chế độ giảm chuyển động.
+- Làm lại banner, thêm mục giới thiệu, thư viện hoạt động, đối tác, chân trang có liên hệ và liên kết nhanh; thêm trang `404.html`.
+- Dự án, nhân sự và số liệu hiển thị vẫn là **dữ liệu minh họa** và được ghi rõ như vậy; thay bằng dữ liệu thật khi có máy chủ.

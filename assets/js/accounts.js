@@ -2,7 +2,7 @@
    file này nằm công khai trên GitHub Pages nên ai cũng đọc được. Không đưa dữ liệu thật lên trang này.
    Khi chạy thật hãy chuyển sang máy chủ xác thực (ví dụ Supabase Auth, theo mục 11.2 của bản thiết kế). */
 window.IJP_CONFIG={
-  demoHint:true,                       /* true: hiện danh sách tài khoản dùng thử ở cửa sổ đăng nhập. Đặt false khi công bố. */
+  demoHint:false,                       /* true: hiện danh sách tài khoản dùng thử ở cửa sổ đăng nhập. Đặt false khi công bố. */
   demoPassword:'Demo@2027-{ROLE}',     /* chỉ dùng để hiện gợi ý; mật khẩu thật nằm ở dạng băm bên dưới */
   demoSwitch:false,                    /* true: hiện lại ô "Tài khoản dùng thử" để đổi vai trò không cần đăng nhập */
   sessionHours:8, rememberDays:7, maxFail:5, lockSec:60, iter:100000
