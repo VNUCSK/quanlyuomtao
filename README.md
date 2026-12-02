@@ -136,3 +136,15 @@ Giới hạn: bản nháp chỉ nằm trong trình duyệt đã tải lên (xóa
 - Thêm mô tả trang, ảnh đại diện tab (favicon), thẻ chia sẻ mạng xã hội, liên kết "Bỏ qua điều hướng", viền focus rõ cho bàn phím, tôn trọng chế độ giảm chuyển động.
 - Làm lại banner, thêm mục giới thiệu, thư viện hoạt động, đối tác, chân trang có liên hệ và liên kết nhanh; thêm trang `404.html`.
 - Dự án, nhân sự và số liệu hiển thị vẫn là **dữ liệu minh họa** và được ghi rõ như vậy; thay bằng dữ liệu thật khi có máy chủ.
+
+
+## Liên kết dữ liệu giữa các tab và ngày kết thúc tùy chọn
+
+- **Ngày kết thúc dự án không bắt buộc.** Dự án mới theo dõi theo thời gian thực. Khi chưa có ngày kết thúc, hệ thống tính kế hoạch từ hạn của từng nhiệm vụ (nếu có); chưa có thì trạng thái là "Chưa có mốc kế hoạch", không báo lỗi. Ngày bắt đầu và hạn của nhiệm vụ ở ADM06 cũng không bắt buộc.
+- **Một nguồn dữ liệu theo mã dự án** (`assets/js/data.js`, `window.IJP_DATA`). Nhiệm vụ nằm trong hồ sơ dự án (`j.tk`), dùng chung giữa tab Dự án & hồ sơ QR, tab Tiến độ và ADM06. KPI, nhật ký, sản phẩm, thành viên, cố vấn, đánh giá, năng lực, kết nối, phễu khách hàng đều lưu theo mã dự án và hiện ở mọi tab liên quan.
+- **6 dự án mẫu** (GreenPack, SmartFarm, EduAI, EcoWater, MediTrack, RecycleGo) được nạp đủ số liệu dựng từ danh mục `FP/FU` ở trang Giới thiệu: người dùng thử, khách trả tiền, phiên bản, mức trưởng thành, hành trình, thành viên và điểm năng lực. Nhờ đó con số ở trang Giới thiệu khớp với các tab chức năng. Nút "Nạp dự án mẫu" (khi chưa có dự án) dùng bộ số liệu mục 10.1.
+- **Tab có ô chọn dự án** (`assets/js/links.js`): Tiến độ, Trưởng thành & thị trường, Hồ sơ năng lực, Kết nối; Dashboard có thêm thẻ thành viên, phiên cố vấn, dự án có MVP, doanh thu, vốn huy động.
+- **Hồ sơ dự án** có thêm tab Sản phẩm, Đội ngũ, Cố vấn; các tab Hành trình, Chỉ số, Minh chứng đọc từ dữ liệu chung cho mọi dự án (không chỉ dự án mẫu).
+- **Hồ sơ công khai (QR)** chỉ hiện dữ liệu đã duyệt công khai; doanh thu, chi phí và dữ liệu nội bộ bị ẩn.
+- **Mục mới** "Kiểm chứng khách hàng" (Sitemap & module > CV) để nhập số khách tiếp cận, quan tâm, dùng thử, có ý định mua, trả tiền; tab Trưởng thành & thị trường tự vẽ phễu.
+- Dữ liệu cũ được chuyển tự động: kho nhiệm vụ riêng (`ijp_tasks`) gộp vào hồ sơ dự án; dự án mẫu cũ được nạp lại đủ số liệu.
