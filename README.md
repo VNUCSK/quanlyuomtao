@@ -148,3 +148,15 @@ Giới hạn: bản nháp chỉ nằm trong trình duyệt đã tải lên (xóa
 - **Hồ sơ công khai (QR)** chỉ hiện dữ liệu đã duyệt công khai; doanh thu, chi phí và dữ liệu nội bộ bị ẩn.
 - **Mục mới** "Kiểm chứng khách hàng" (Sitemap & module > CV) để nhập số khách tiếp cận, quan tâm, dùng thử, có ý định mua, trả tiền; tab Trưởng thành & thị trường tự vẽ phễu.
 - Dữ liệu cũ được chuyển tự động: kho nhiệm vụ riêng (`ijp_tasks`) gộp vào hồ sơ dự án; dự án mẫu cũ được nạp lại đủ số liệu.
+
+
+## Xem tất cả dự án trong một tab và quá trình phát triển theo thời gian
+
+- Ba tab **Tiến độ**, **Trưởng thành & thị trường**, **Hồ sơ năng lực** hiện tất cả dự án thành các thẻ nối nhau, kéo xuống để xem tổng quan từng dự án. Thanh trên cùng (dính khi cuộn) có nút nhảy tới từng dự án, lọc theo giai đoạn, "Mở rộng/Thu gọn tất cả".
+- Mỗi dự án ở tab **Tiến độ** có mục **Quá trình phát triển theo thời gian**, chia theo kỳ (khoảng 1 tháng từ ngày bắt đầu):
+  - **Đã làm** trong kỳ: nhiệm vụ (kèm ngày, người phụ trách, đã hoàn thành hay còn dở), nhật ký, phiên cố vấn, phiên bản sản phẩm.
+  - **Kết quả và đánh giá**: tiến độ đầu kỳ → cuối kỳ so với kế hoạch, các chỉ số thay đổi (từ → đến), điểm trưởng thành nếu có đánh giá, và xếp loại (Phát triển tốt / Ổn định, chậm hơn kế hoạch / Chậm so với kế hoạch / Chưa tiến triển) tự tính.
+  - Các kỳ **dự kiến** tiếp theo cho đến khi **hoàn thành ươm tạo**: ngày kết thúc dự kiến, số nhiệm vụ còn lại; dự án đã tốt nghiệp ghi kết quả cuối.
+- Khi chưa có lịch sử cập nhật tiến độ từ ngày bắt đầu, phần trước lần cập nhật đầu tiên được nội suy và ghi "ước tính".
+- Dữ liệu mẫu của 6 dự án được dựng lại có ngày cho nhật ký, đánh giá trưởng thành và năng lực (phiên bản dữ liệu mẫu 2). Lần mở đầu tiên sau khi cập nhật, các bản ghi mẫu cũ của 6 dự án này được thay bằng bản mới; bản ghi bạn nhập sau đó được giữ.
+- Đánh giá trưởng thành và năng lực nhập mới tự ghi ngày để xếp đúng kỳ.

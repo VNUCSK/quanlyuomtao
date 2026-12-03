@@ -214,7 +214,7 @@ q('.ls',h).onclick=function(e){var b=e.target.closest('[data-of]');if(!b)return;
 if(f){f.oninput=pv;pv();f.onsubmit=function(e){e.preventDefault();var s=cur(),r=ix(c.it,s),D=ld(c.key,[]),sj=f.elements.sj.value.trim(),er=q('.er',f);if(!sj){er.textContent='Cần chọn đối tượng đánh giá.';return}
 var pc=PC(c.act,c.proj?sj:undefined,{sj:sj});if(!pc.ok){er.textContent=pc.reason;return}
 if(!c.proj&&L0!='a'&&L0!='s'&&!ld('ijp_mem',[]).some(function(m){return m.n.trim().toLowerCase()==sj.toLowerCase()&&PO.inScope(m.p)})){er.textContent='Cá nhân này không thuộc dự án trong phạm vi của bạn (kiểm tra mục Thành viên).';return}
-er.textContent='';D.push({sj:sj,pd:f.elements.pd.value,sc:s,ix:r.v,kd:kdf(),by:role(),who:u.email,rv:c.rv,ts:new Date().toISOString()});sv(c.key,D);paint()}}paint()}
+er.textContent='';D.push({sj:sj,pd:f.elements.pd.value,d:new Date().toISOString().slice(0,10),sc:s,ix:r.v,kd:kdf(),by:role(),who:u.email,rv:c.rv,ts:new Date().toISOString()});sv(c.key,D);paint()}}paint()}
 /* ---- Nội dung công khai (CMS) ---- */
 function applyCms(){var C=ld('ijp_cms',{}),N=ld('ijp_news',[]).filter(function(r){return r.st=='Đã đăng'}).sort(function(a,b){return a.d<b.d?1:-1}).slice(0,5),hd=q('header.ij-h h1'),hp=q('header.ij-h p'),w=q('#intro .w');
 if(hd){if(hd.dataset.o==null)hd.dataset.o=hd.textContent;hd.textContent=C.t||hd.dataset.o}
