@@ -152,12 +152,12 @@ Giới hạn: bản nháp chỉ nằm trong trình duyệt đã tải lên (xóa
 
 ## So sánh tất cả dự án trong từng tab chức năng
 
-Các tab **Tiến độ**, **Trưởng thành & thị trường**, **Hồ sơ năng lực** vẫn là các tab riêng, nhưng mỗi tab hiện **toàn bộ dự án ươm tạo để so sánh**. Thanh trên cùng (dính khi cuộn) có lọc theo giai đoạn, sắp xếp, "Mở chi tiết tất cả / Thu gọn". Mỗi dự án có một màu cố định xuyên suốt các biểu đồ.
+Các tab **Tiến độ**, **Trưởng thành & thị trường**, **Hồ sơ năng lực** vẫn là các tab riêng, nhưng mỗi tab hiện **toàn bộ dự án ươm tạo để so sánh**. Thanh trên cùng (dính khi cuộn) có lọc theo giai đoạn, sắp xếp, "Mở rộng / Thu gọn tất cả". Ba tab chỉ hiện với tài khoản có quyền xem dữ liệu dự án (đăng nhập U01–U08 theo ma trận); khách chưa đăng nhập không thấy. Mỗi dự án có một màu cố định xuyên suốt các biểu đồ.
 
 - **Tiến độ**: thẻ tổng hợp (số dự án, tiến độ trung bình, đúng tiến độ / cần theo dõi / chậm); bảng so sánh (tiến độ thực tế kèm vạch kế hoạch, chênh lệch, trạng thái, việc xong, quá hạn); biểu đồ tiến độ qua các kỳ của mọi dự án (căn theo tháng kể từ ngày bắt đầu); lộ trình tất cả dự án trên một trục thời gian có vạch hôm nay.
 - **Trưởng thành & thị trường**: bảng MI theo 6 chiều (ô đậm = điểm cao) và mức tiến bộ; radar nhiều dự án chồng lên nhau (bỏ chọn để bớt đường); bảng phễu khách hàng cùng tỷ lệ giữa các bước; xếp hạng tỷ lệ chuyển đổi; biểu đồ tăng trưởng nhiều dự án, đổi chỉ số bằng ô chọn.
 - **Hồ sơ năng lực**: bảng so sánh mọi thành viên theo 8 năng lực; năng lực trung bình theo dự án; xếp hạng mức tiến bộ.
-- Dưới phần so sánh là **chi tiết từng dự án** (thu gọn), bấm tên dự án để mở. Trong tab Tiến độ, mục này có **Quá trình phát triển theo thời gian**, chia theo kỳ (khoảng 1 tháng từ ngày bắt đầu):
+- Mỗi tab là **một trang dài**: phần so sánh ở trên, bên dưới là **toàn bộ các dự án được trình bày đầy đủ và mở sẵn**, kéo xuống để xem lần lượt (có nút nhảy tới từng dự án, nút Mở rộng/Thu gọn tất cả nếu muốn gọn lại). Trong tab Tiến độ, mục này có **Quá trình phát triển theo thời gian**, chia theo kỳ (khoảng 1 tháng từ ngày bắt đầu):
   - **Đã làm** trong kỳ: nhiệm vụ (kèm ngày, người phụ trách, đã hoàn thành hay còn dở, việc kéo dài sang kỳ sau), nhật ký, phiên cố vấn, phiên bản sản phẩm.
   - **Kết quả và đánh giá**: tiến độ đầu kỳ → cuối kỳ so với kế hoạch, các chỉ số thay đổi (từ → đến), điểm trưởng thành nếu có đánh giá, và xếp loại tự tính.
   - Các kỳ **dự kiến** tiếp theo đến khi **hoàn thành ươm tạo**; dự án đã tốt nghiệp ghi kết quả cuối.
