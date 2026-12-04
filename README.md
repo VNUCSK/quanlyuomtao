@@ -44,7 +44,7 @@ Còn thiếu (cần backend hoặc làm thêm): lưu phiên bản kế hoạch k
 
 Nút **Đăng nhập** nằm ở góc phải thanh điều hướng. Chưa đăng nhập = **Khách (U09)**, chỉ thấy nội dung công khai. Đăng nhập xong, vai trò của tài khoản quyết định tab và chức năng hiển thị (ma trận ở tab "Phân quyền").
 
-Tài khoản dùng thử (mật khẩu dạng `Demo@2027-` + mã vai trò):
+Tài khoản dùng thử (mật khẩu chung: `1`):
 
 | Vai trò | Email | Mật khẩu |
 |---|---|---|
@@ -54,7 +54,7 @@ Tài khoản dùng thử (mật khẩu dạng `Demo@2027-` + mã vai trò):
 | U04 Thành viên | test4@gmail.com | 1 |
 | U05 Cố vấn | test5@gmail.com | 1 |
 | U06 Hội đồng | test6@gmail.com | 1 |
-| U07 Nhà đầu tư | test7@gmail.com| 1 |
+| U07 Nhà đầu tư | test7@gmail.com | 1 |
 | U08 Doanh nghiệp | test8@gmail.com | 1 |
 
 Tính năng: mật khẩu băm PBKDF2-SHA256 (không lưu dạng rõ), phiên 8 giờ hoặc 7 ngày nếu chọn "Ghi nhớ", khóa 60 giây sau 5 lần sai, đăng xuất, nhật ký đăng nhập. Quản trị viên (U01) vào Sitemap & module > "Quản lý tài khoản" để tạo, khóa/mở, đặt lại mật khẩu.

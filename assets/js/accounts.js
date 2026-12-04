@@ -3,7 +3,7 @@
    Khi chạy thật hãy chuyển sang máy chủ xác thực (ví dụ Supabase Auth, theo mục 11.2 của bản thiết kế). */
 window.IJP_CONFIG={
   demoHint:false,                       /* true: hiện danh sách tài khoản dùng thử ở cửa sổ đăng nhập. Đặt false khi công bố. */
-  demoPassword:'Demo@2027-{ROLE}',     /* chỉ dùng để hiện gợi ý; mật khẩu thật nằm ở dạng băm bên dưới */
+  demoPassword:'1',     /* chỉ dùng để hiện gợi ý; mật khẩu thật nằm ở dạng băm bên dưới */
   demoSwitch:false,                    /* true: hiện lại ô "Tài khoản dùng thử" để đổi vai trò không cần đăng nhập */
   sessionHours:8, rememberDays:7, maxFail:5, lockSec:60, iter:100000
 };
@@ -11,11 +11,11 @@ window.IJP_CONFIG={
 window.IJP_ACCOUNTS=[
  {
   "id": "acc-u01",
-  "email": "u01@ijp.demo",
+  "email": "test1@gmail.com",
   "name": "Quản trị viên hệ thống (demo)",
   "role": "U01",
   "salt": "ijp-u01",
-  "hash": "252106d8ec3a1dbc147d94f601de2019bdbc144d537719e0adc242498526a0ad",
+  "hash": "d40db2d2d01d24899d7d5f8b96af6d4a79d2d5e3ff89b9e231606cb2922eca0d",
   "active": true,
   "projects": [],
   "alias": "",
@@ -23,11 +23,11 @@ window.IJP_ACCOUNTS=[
  },
  {
   "id": "acc-u02",
-  "email": "u02@ijp.demo",
+  "email": "test2@gmail.com",
   "name": "Ban quản lý chương trình (demo)",
   "role": "U02",
   "salt": "ijp-u02",
-  "hash": "bb5bd08467b5fa69f27f4f979d68595790f1d55ac528002e9aeabc9037986cf4",
+  "hash": "2d4907cbc69a960966e0de467ea18efa67248bd8e57fa828cba2ba302863e223",
   "active": true,
   "projects": [],
   "alias": "",
@@ -35,11 +35,11 @@ window.IJP_ACCOUNTS=[
  },
  {
   "id": "acc-u03",
-  "email": "u03@ijp.demo",
+  "email": "test3@gmail.com",
   "name": "Trưởng nhóm dự án (demo)",
   "role": "U03",
   "salt": "ijp-u03",
-  "hash": "7cd8c19f187d664071b4d8a3f3aa7f79287339e4c82139f330ca76b0e2b074dc",
+  "hash": "eb825320cc07cfc2eb4a73a3d65246128a97593aaca52e226087dfc8bc7af0de",
   "active": true,
   "projects": [
    "INC-2026-001"
@@ -49,11 +49,11 @@ window.IJP_ACCOUNTS=[
  },
  {
   "id": "acc-u04",
-  "email": "u04@ijp.demo",
+  "email": "test4@gmail.com",
   "name": "Thành viên dự án (sinh viên) (demo)",
   "role": "U04",
   "salt": "ijp-u04",
-  "hash": "9427226603c817cfaff73a648d187ff9f755d7540e3d4da3312e1ef0969a6a53",
+  "hash": "d48be591e92f1e7dcacd855bc4b0ad2bd0576b82a4c7b6306bb05225c6e103be",
   "active": true,
   "projects": [
    "INC-2026-001"
@@ -65,11 +65,11 @@ window.IJP_ACCOUNTS=[
  },
  {
   "id": "acc-u05",
-  "email": "u05@ijp.demo",
+  "email": "test5@gmail.com",
   "name": "Cố vấn – Mentor (demo)",
   "role": "U05",
   "salt": "ijp-u05",
-  "hash": "6418a6356ce96abc9951476dc631884cd6e776e2089da65d3c5d39d70105e539",
+  "hash": "356b267e21ccee990c77138783056c59964765d4316532cb467e56464e5ab97b",
   "active": true,
   "projects": [
    "INC-2026-001",
@@ -80,11 +80,11 @@ window.IJP_ACCOUNTS=[
  },
  {
   "id": "acc-u06",
-  "email": "u06@ijp.demo",
+  "email": "test6@gmail.com",
   "name": "Chuyên gia / Hội đồng đánh giá (demo)",
   "role": "U06",
   "salt": "ijp-u06",
-  "hash": "b54517dd6e9d6f47668ba13c75779f8c1e9f9e89ce237285b8475f2c17e8494c",
+  "hash": "3015d1f2f4223e7724c430a7e78b2a54cc2734231e2cf3e785c010b35ddd889d",
   "active": true,
   "projects": [
    "INC-2026-001",
@@ -96,11 +96,11 @@ window.IJP_ACCOUNTS=[
  },
  {
   "id": "acc-u07",
-  "email": "u07@ijp.demo",
+  "email": "test7@gmail.com",
   "name": "Nhà đầu tư (demo)",
   "role": "U07",
   "salt": "ijp-u07",
-  "hash": "88fd82a8835550f7bfa970682dd3f7e245dbf405ac90a8febf8108c9ba6d8acf",
+  "hash": "ddb457f69aebaa05f88d593a74388def4cf72e3d432ade81b1ec017fed652899",
   "active": true,
   "projects": [
    "INC-2026-001"
@@ -110,11 +110,11 @@ window.IJP_ACCOUNTS=[
  },
  {
   "id": "acc-u08",
-  "email": "u08@ijp.demo",
+  "email": "test8@gmail.com",
   "name": "Doanh nghiệp / đối tác (demo)",
   "role": "U08",
   "salt": "ijp-u08",
-  "hash": "1cd8ed4743c9208b1bfa8199a8e2c45d96b38992676615bce309c6f6dbf108db",
+  "hash": "5ea11bef17be90be446bcf83d3c8aacf8b2d91ea2985d038e35590b3b93f967e",
   "active": true,
   "projects": [
    "INC-2026-001"
