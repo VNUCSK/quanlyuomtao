@@ -48,14 +48,14 @@ Tài khoản dùng thử (mật khẩu dạng `Demo@2027-` + mã vai trò):
 
 | Vai trò | Email | Mật khẩu |
 |---|---|---|
-| U01 Quản trị viên | u01@ijp.demo | Demo@2027-U01 |
-| U02 Ban quản lý | u02@ijp.demo | Demo@2027-U02 |
-| U03 Trưởng nhóm | u03@ijp.demo | Demo@2027-U03 |
-| U04 Thành viên | u04@ijp.demo | Demo@2027-U04 |
-| U05 Cố vấn | u05@ijp.demo | Demo@2027-U05 |
-| U06 Hội đồng | u06@ijp.demo | Demo@2027-U06 |
-| U07 Nhà đầu tư | u07@ijp.demo | Demo@2027-U07 |
-| U08 Doanh nghiệp | u08@ijp.demo | Demo@2027-U08 |
+| U01 Quản trị viên | test1 | 1 |
+| U02 Ban quản lý | test2 | 1 |
+| U03 Trưởng nhóm | test3 | 1 |
+| U04 Thành viên | test4 | 1 |
+| U05 Cố vấn | test5 | 1 |
+| U06 Hội đồng | test6 | 1 |
+| U07 Nhà đầu tư | test7| 1 |
+| U08 Doanh nghiệp | test8 | 1 |
 
 Tính năng: mật khẩu băm PBKDF2-SHA256 (không lưu dạng rõ), phiên 8 giờ hoặc 7 ngày nếu chọn "Ghi nhớ", khóa 60 giây sau 5 lần sai, đăng xuất, nhật ký đăng nhập. Quản trị viên (U01) vào Sitemap & module > "Quản lý tài khoản" để tạo, khóa/mở, đặt lại mật khẩu.
 
